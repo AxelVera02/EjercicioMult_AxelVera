@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia Pro - Canvas Interactivo</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">Multimedia Pro</h1>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="imagen.html">Imágenes</a></li>
+                <li><a href="audio.html">Audio</a></li>
+                <li><a href="video.html">Videos</a></li>
+                <li><a href="embebido.html">Embebido</a></li>
+                <li><a href="opcional.html" class="active">Canvas</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h2 class="page-title">Canvas Interactivo</h2>
+        
+        <div class="canvas-container">
+            <p class="canvas-instruction">Dibuja con tu mouse en el lienzo</p>
+            
+            <div class="canvas-wrapper">
+                <canvas id="drawingCanvas" width="800" height="400"></canvas>
+            </div>
+
+            <div class="canvas-controls">
+                <div class="color-picker-group">
+                    <label>Color:</label>
+                    <input type="color" id="colorPicker" value="#7c3aed">
+                </div>
+                
+                <div class="size-picker-group">
+                    <label>Grosor:</label>
+                    <input type="range" id="sizePicker" min="1" max="20" value="3">
+                    <span id="sizeValue">3</span>
+                </div>
+
+                <button id="clearCanvas" class="btn-clear">
+                    🗑️ Limpiar Canvas
+                </button>
+
+                <button id="saveCanvas" class="btn-download">
+                    💾 Guardar Imagen
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2024 Multimedia Pro - Axel Vera y Aragón</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

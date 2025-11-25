@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia Pro - Audio</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">Multimedia Pro</h1>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="imagen.html">Imágenes</a></li>
+                <li><a href="audio.html" class="active">Audio</a></li>
+                <li><a href="video.html">Videos</a></li>
+                <li><a href="embebido.html">Embebido</a></li>
+                <li><a href="opcional.html">Canvas</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h2 class="page-title">Colección de Audio</h2>
+        
+        <div class="audio-list">
+            <div class="audio-item">
+                <div class="audio-header">
+                    <div>
+                        <h3>Melodía Ambiental</h3>
+                        <p class="audio-duration">Duración: 3:45</p>
+                    </div>
+                    <div class="audio-icon">🎵</div>
+                </div>
+                <audio controls class="audio-player">
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+                <a href="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" download class="btn-download">
+                    ⬇️ Descargar Audio
+                </a>
+            </div>
+
+            <div class="audio-item">
+                <div class="audio-header">
+                    <div>
+                        <h3>Música Clásica</h3>
+                        <p class="audio-duration">Duración: 4:20</p>
+                    </div>
+                    <div class="audio-icon">🎵</div>
+                </div>
+                <audio controls class="audio-player">
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+                <a href="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" download class="btn-download">
+                    ⬇️ Descargar Audio
+                </a>
+            </div>
+
+            <div class="audio-item">
+                <div class="audio-header">
+                    <div>
+                        <h3>Jazz Suave</h3>
+                        <p class="audio-duration">Duración: 5:10</p>
+                    </div>
+                    <div class="audio-icon">🎵</div>
+                </div>
+                <audio controls class="audio-player">
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" type="audio/mpeg">
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+                <a href="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" download class="btn-download">
+                    ⬇️ Descargar Audio
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2024 Multimedia Pro - Axel Vera y Aragón</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

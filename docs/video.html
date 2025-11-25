@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia Pro - Videos</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">Multimedia Pro</h1>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="imagen.html">Imágenes</a></li>
+                <li><a href="audio.html">Audio</a></li>
+                <li><a href="video.html" class="active">Videos</a></li>
+                <li><a href="embebido.html">Embebido</a></li>
+                <li><a href="opcional.html">Canvas</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h2 class="page-title">Colección de Videos</h2>
+        
+        <div class="video-grid">
+            <div class="video-item">
+                <h3>Video Demo 1</h3>
+                <video controls class="video-player">
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <a href="https://www.w3schools.com/html/mov_bbb.mp4" download class="btn-download">
+                    ⬇️ Descargar Video
+                </a>
+            </div>
+
+            <div class="video-item">
+                <h3>Video Demo 2</h3>
+                <video controls class="video-player">
+                    <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <a href="https://www.w3schools.com/html/movie.mp4" download class="btn-download">
+                    ⬇️ Descargar Video
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2024 Multimedia Pro - Axel Vera y Aragón</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

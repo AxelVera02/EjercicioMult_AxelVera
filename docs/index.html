@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia Pro - Inicio</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">Multimedia Pro</h1>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="imagen.html">Imágenes</a></li>
+                <li><a href="audio.html">Audio</a></li>
+                <li><a href="video.html">Videos</a></li>
+                <li><a href="embebido.html">Embebido</a></li>
+                <li><a href="opcional.html">Canvas</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <h1 class="hero-title">Bienvenido a Multimedia Pro</h1>
+            <p class="hero-subtitle">Explora nuestra colección de contenido multimedia: imágenes, audio, videos y más</p>
+        </section>
+
+        <section class="cards-grid">
+            <div class="card" onclick="window.location.href='imagen.html'">
+                <div class="card-icon">🖼️</div>
+                <h3>Imágenes</h3>
+                <p>Explora contenido de imágenes</p>
+            </div>
+
+            <div class="card" onclick="window.location.href='audio.html'">
+                <div class="card-icon">🎵</div>
+                <h3>Audio</h3>
+                <p>Explora contenido de audio</p>
+            </div>
+
+            <div class="card" onclick="window.location.href='video.html'">
+                <div class="card-icon">🎬</div>
+                <h3>Videos</h3>
+                <p>Explora contenido de videos</p>
+            </div>
+
+            <div class="card" onclick="window.location.href='embebido.html'">
+                <div class="card-icon">📄</div>
+                <h3>Embebido</h3>
+                <p>Explora contenido embebido</p>
+            </div>
+
+            <div class="card" onclick="window.location.href='opcional.html'">
+                <div class="card-icon">✨</div>
+                <h3>Canvas</h3>
+                <p>Explora contenido de canvas</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2024 Multimedia Pro - Axel Vera y Aragón</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

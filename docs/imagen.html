@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia Pro - Imágenes</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">Multimedia Pro</h1>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="imagen.html" class="active">Imágenes</a></li>
+                <li><a href="audio.html">Audio</a></li>
+                <li><a href="video.html">Videos</a></li>
+                <li><a href="embebido.html">Embebido</a></li>
+                <li><a href="opcional.html">Canvas</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h2 class="page-title">Galería de Imágenes</h2>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop" alt="Paisaje Natural">
+                <div class="gallery-info">
+                    <h3>Paisaje Natural</h3>
+                    <button class="btn-download" onclick="downloadImage('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=600&fit=crop', 'Paisaje-Natural')">
+                        ⬇️ Descargar
+                    </button>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=400&h=300&fit=crop" alt="Arquitectura">
+                <div class="gallery-info">
+                    <h3>Arquitectura</h3>
+                    <button class="btn-download" onclick="downloadImage('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=800&h=600&fit=crop', 'Arquitectura')">
+                        ⬇️ Descargar
+                    </button>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=300&fit=crop" alt="Naturaleza">
+                <div class="gallery-info">
+                    <h3>Naturaleza</h3>
+                    <button class="btn-download" onclick="downloadImage('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&h=600&fit=crop', 'Naturaleza')">
+                        ⬇️ Descargar
+                    </button>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=400&h=300&fit=crop" alt="Ciudad">
+                <div class="gallery-info">
+                    <h3>Ciudad</h3>
+                    <button class="btn-download" onclick="downloadImage('https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800&h=600&fit=crop', 'Ciudad')">
+                        ⬇️ Descargar
+                    </button>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=400&h=300&fit=crop" alt="Arte">
+                <div class="gallery-info">
+                    <h3>Arte</h3>
+                    <button class="btn-download" onclick="downloadImage('https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=800&h=600&fit=crop', 'Arte')">
+                        ⬇️ Descargar
+                    </button>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&h=300&fit=crop" alt="Tecnología">
+                <div class="gallery-info">
+                    <h3>Tecnología</h3>
+                    <button class="btn-download" onclick="downloadImage('https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=600&fit=crop', 'Tecnologia')">
+                        ⬇️ Descargar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2024 Multimedia Pro - Axel Vera y Aragón</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
